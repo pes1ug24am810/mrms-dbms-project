@@ -74,6 +74,9 @@ The system provides dedicated dashboards and privileges for **five roles**:
 ```
 MRMS_Full_Project/
 │
+├──database/
+│  └──DBMS_TABLES_VALUES.sql
+│
 ├── mrms-backend/
 │   ├── config/db.js
 │   ├── controllers/
